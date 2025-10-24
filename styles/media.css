@@ -1,0 +1,181 @@
+@media (max-width: 768px) 
+{
+
+  
+  .newsletter-card
+  {
+    background-color: white;
+    width: 100%;
+    max-width: 608px;
+    border-radius: 2rem;
+  }
+
+
+  .newsletter-content
+  {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 528px;
+    margin: 42.86px 40px;
+  }
+
+
+  .image-container
+  {
+    width: 100%;
+    max-width: 528px;
+    height: 22.39288rem;
+    margin-bottom: 40px;
+  }
+
+  .subscribe
+  {
+    width: 528px;
+    margin: 0px;
+  }
+  
+  .image-container img
+  {
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .contents
+  {
+    align-items: flex-start;
+  }
+
+  .form input,
+  .form button {
+   
+    width: 528px;
+  }
+
+}
+
+@media (max-width: 555.56px)
+{
+
+  body
+  {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0px;
+  }
+
+  main
+  {
+    width: 375px;
+    
+  }
+
+
+  .newsletter-content
+  {
+    margin: 0px;
+  }
+
+  .subscribe
+  {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 327px;
+  }
+
+
+  .headline
+  {
+    font-size: 40px;
+  }
+
+  .image-container
+  {
+    width: 100%;
+    max-width: 528px;
+    height: 22.39288rem;
+    margin-bottom: 40px;
+  }
+
+  .form
+  {
+    width: 327px;
+  }
+
+  .form input,
+  .form button {
+   
+    width: 327px;
+  }
+
+
+
+
+}
+
+@media (max-width: 430px)
+{
+
+  body
+  {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0px;
+  }
+
+  main
+  {
+    width: 325px;
+    
+  }
+
+
+  .newsletter-content
+  {
+    margin: 0px;
+  }
+
+  .subscribe
+  {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 325px;
+  }
+
+
+  .headline
+  {
+    font-size: 40px;
+  }
+
+  .image-container
+  {
+    width: 100%;
+    max-width: 528px;
+    height: 22.39288rem;
+    margin-bottom: 40px;
+  }
+
+  .form
+  {
+    width: 325px;
+  }
+
+  .form input,
+  .form button {
+   
+    width: 325px;
+  }
+
+
+
+
+}
+

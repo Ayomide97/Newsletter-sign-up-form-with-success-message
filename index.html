@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Newsletter sign-up form</title>
+    <link rel="stylesheet" href="./styles/styles.css">
+    <link rel="stylesheet" href="./styles/media.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  </head>
+  <body>
+
+    <main>
+      <div class="newsletter-card">
+        <div class="newsletter-content">
+          <div class="image-container">
+            <img src="./assets/Image-browser.svg">
+          </div>
+
+          <div class="subscribe">
+            <div class="contents">
+              <div class="offerings">
+                <div class="headline">Stay updated!</div>
+
+                <p class="tagline">Join 60,000+ product managers receiving monthly updates on:</p>
+
+                <div class="features">
+                  <div class="check-container">
+                    <div><img src="./assets/check.svg"></div>
+                    <p>Products discovery and building what matters</p>
+                  </div>
+                  <div class="check-container">
+                    <div><img src="./assets/check.svg"></div>
+                    <p>Measuring to ensure updates are a success</p>
+                  </div>
+                  <div class="check-container">
+                    <div><img src="./assets/check.svg"></div>
+                    <p>And much more!</p>
+                  </div>
+                </div>
+              
+              </div>
+            </div>
+
+            <div class="form">
+
+              <div class="user-email">
+                <div>
+                  <p>Email address</p>
+                  <p class="email-error hidden">Valid email required</p>
+                </div>
+                <input type="text" placeholder="email@company.com" id="email-address" aria-label="email-address" class="">
+              </div>
+            
+              <button class="subscription-button" aria-label="submit">Subscribe to monthly newsletter</button>
+            </div>
+
+          </div>
+          
+          
+        </div>
+      </div>
+     
+
+      <div class="success-card hidden">
+        <div class="success-details">
+          <div class="thanks-section">
+            <img src="./assets/check.svg"> 
+          </div>
+          
+          <div class="headline">Thanks for subscribing!</div>
+
+          <p class="confirmation-message"></p>
+
+          <button>Dismiss message</button>
+        </div>
+      </div>
+
+
+    </main>
+
+    <script src="./scripts/script.js"></script>
+  </body>
+</html>
