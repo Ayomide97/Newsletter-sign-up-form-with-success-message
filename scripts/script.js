@@ -5,11 +5,17 @@ const newsletter = document.querySelector('.newsletter-card')
 const successCard = document.querySelector('.success-card')
 const validEmail = document.querySelector('.email-error')
 const confirmation = document.querySelector('.confirmation-message')
+const dismissButton = document.getElementById('dismiss')
 
 subscription.addEventListener('click', (event)=>{
 
  emailValidation(userEmail.value, event);
 
+})
+
+dismissButton.addEventListener('click', (event) =>
+{
+  newsletterReveal();
 })
 
 
@@ -38,5 +44,15 @@ function emailValidation(email, event)
     validEmail.classList.remove('hidden');
   }
 
+}
+
+function newsletterReveal()
+{
+
+  successCard.classList.toggle('hidden');
+  newsletter.classList.toggle('hidden');
 
 }
+
+
+
